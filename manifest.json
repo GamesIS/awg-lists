@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-12-26T13:40:52.695350678Z",
+  "sets": {
+    "forkozz": {
+      "title": "Forkozz",
+      "count": 9422,
+      "counts": {
+        "domains": 9422,
+        "full": 2,
+        "subnets": 884,
+        "suffix": 9420
+      }
+    },
+    "forkozz-blg": {
+      "title": "BLG · Болгария",
+      "count": 53,
+      "counts": {
+        "domains": 53,
+        "subnets": 0,
+        "suffix": 53
+      }
+    },
+    "forkozz-bypass": {
+      "title": "BYPASS · Не раскладывать",
+      "count": 270,
+      "counts": {
+        "domains": 270,
+        "subnets": 0,
+        "suffix": 270
+      }
+    },
+    "forkozz-ch": {
+      "title": "CH · Швейцария",
+      "count": 126,
+      "counts": {
+        "domains": 126,
+        "subnets": 0,
+        "suffix": 126
+      }
+    },
+    "forkozz-de": {
+      "title": "DE · Amnezia Premium",
+      "count": 78,
+      "counts": {
+        "domains": 78,
+        "subnets": 0,
+        "suffix": 78
+      }
+    },
+    "forkozz-dead": {
+      "title": "DEAD · Не работает",
+      "count": 3121,
+      "counts": {
+        "domains": 3121,
+        "full": 1,
+        "subnets": 0,
+        "suffix": 3120
+      }
+    },
+    "forkozz-direct": {
+      "title": "DIRECT · Напрямую",
+      "count": 5827,
+      "counts": {
+        "domains": 5827,
+        "subnets": 29026,
+        "suffix": 5827
+      }
+    },
+    "forkozz-nl": {
+      "title": "NL · Amnezia Premium",
+      "count": 77,
+      "counts": {
+        "domains": 77,
+        "subnets": 0,
+        "suffix": 77
+      }
+    },
+    "forkozz-riga": {
+      "title": "RIGA · Латвия",
+      "count": 1602,
+      "counts": {
+        "domains": 1602,
+        "subnets": 0,
+        "suffix": 1602
+      }
+    },
+    "forkozz-se": {
+      "title": "SE · Швеция",
+      "count": 971,
+      "counts": {
+        "domains": 971,
+        "full": 1,
+        "subnets": 0,
+        "suffix": 970
+      }
+    }
+  },
+  "sha256": {
+    "awg-geoip.dat": "c7eae64a98e53c6d51dfca90cba6b76be176e9afd063fc55bae103fc050ef3b9",
+    "awg-lists.dat": "45b81983a645d74ff9c907ad2e570ac657b81b6f23532e29fe53f6c53c784b51",
+    "lists/forkozz-direct.srs": "c2958279db7cba0ab2f12fe56db1805f67cae63d33563d772ce33102a0f8fec5"
+  }
+}
